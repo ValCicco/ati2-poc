@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { TareaDetalleComponent } from './tarea-detalle/tarea-detalle';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [TareaDetalleComponent],
+  template: `<app-tarea-detalle></app-tarea-detalle>`
 })
-export class App {
-  protected readonly title = signal('ati2-poc');
-}
+export class AppComponent {}

@@ -1,0 +1,11 @@
+<div class="card">
+  <h2>{{ tarea.titulo }}</h2>
+  <p>{{ tarea.descripcion }}</p>
+  <p>Fecha límite: {{ tarea.fechaLimite }}</p>
+  <p *ngIf="tarea.completada" style="color:green">✔ Tarea completada</p>
+
+  <button (click)="marcarComoCompletada()" [disabled]="tarea.completada">Marcar como completada</button>
+  <button (click)="editarTarea()">Editar tarea</button>
+  <button (click)="recordarPorWhatsApp()">Recordar por WhatsApp</button>
+  <button (click)="enviarCorreo()">Enviar correo</button>
+</div>
